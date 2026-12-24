@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 [project]
 name = "compression-ai-mcp"
-version = "1.0.10"
+version = "1.0.11"
 readme = "README.md"
 description = "Compression Ai automation via MCP. Includes estimate ratio, suggest algorithm, calculate savings. By MEOK AI Labs."
 license = {file = "LICENSE"}
@@ -25,5 +25,8 @@ packages = ["."]
 only-include = ["server.py", "auth_middleware.py"]
 
 [project.scripts]
-compression-ai-mcp = "server:main"
-compression_ai_mcp = "server:main"
+compression-ai-mcp = "compression_ai_mcp.server:main"
+compression_ai_mcp = "compression_ai_mcp.server:main"
+
+[tool.setuptools]
+packages = ["compression_ai_mcp"]
